@@ -16,10 +16,10 @@ const Navbar = () => {
       <div className="flex gap-2">
         <p className=" rounded-4xl bg-orange text-white ps-2 pt-1 w-8 h-8">a</p>
         <Text
-          className="text-primary font-bold text-2xl"
+          className="text-primary font-bold "
           color="primary"
           weight="normal"
-          size="heading"
+          size="medium"
         >
           Aart Tsom
         </Text>

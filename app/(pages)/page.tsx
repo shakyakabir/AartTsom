@@ -58,22 +58,22 @@ const HomePage = () => {
           </div>
         </div>
       </section> */}
-      <section className="py-16  bg-[#F6F2ED]  mt-15 p-5 font-sans text-[#2c221e]">
+      <section className="py-16    mt-15 p-5 font-sans text-[#2c221e]">
         <div className="   space-y-8">
           {/* Top Header */}
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-[#ebdcd0] pb-6">
             <div>
               <span className="text-[11px] font-bold uppercase tracking-wider text-[#a83d1c] mb-1 block">
-                SHORT-COURSE INTENSIVES
+                Short-Course Intensive
               </span>
               <h2 className="font-serif text-3xl sm:text-4xl text-[#1c1512] font-normal tracking-tight">
-                1-Week Master Workshops
+                Feature Upcomming Workshops
               </h2>
             </div>
-            <p className="text-xs sm:text-sm text-[#78695b] max-w-md font-normal leading-relaxed">
-              Deep, uninterrupted studio residencies designed for intense skill
-              breakthroughs over 5 consecutive days.
-            </p>
+            <div>
+              Explore All Workshops{" "}
+              <ArrowRight className="w-4 h-4 inline-block" />
+            </div>
           </div>
 
           {/* Featured Card */}
@@ -101,9 +101,9 @@ const HomePage = () => {
       )}
 
       {/* -------------------Classes Card-------------------------- */}
-      <section className="bg-[#f7f2eb] py-16 px-6 sm:px-10 lg:px-16 min-h-screen">
+      {/* <section className="bg-[#f7f2eb] py-16 px-6 sm:px-10 lg:px-16 min-h-screen">
         <div className="max-w-7xl mx-auto">
-          {/* Section Header */}
+        
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
             <div className="space-y-1">
               <span className="text-[11px] font-bold text-[#b83b14] uppercase tracking-widest">
@@ -128,14 +128,13 @@ const HomePage = () => {
             </div>
           </div>
 
-          {/* 2-Column Responsive Card Grid */}
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             {programsData.map((program) => (
               <ProgramCard key={program.id} {...program} />
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       <section className=" py-16 px-6 sm:px-10 lg:px-16 min-h-screen">
         <div className="max-w-7xl mx-auto">
@@ -146,7 +145,7 @@ const HomePage = () => {
                 ACADEMIC CATALOG
               </span>
               <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#1c1512] font-normal tracking-tight">
-                Classes
+                Feature Classes
               </h2>
             </div>
 
