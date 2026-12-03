@@ -15,11 +15,10 @@ import {
   User,
   Users,
 } from "lucide-react";
-import {
-  programsData,
-  type ProgramCardProps,
-} from "@/app/features/mock/ProgramCardData";
-import ProgramCard from "@/app/components/card/ProgramCard";
+import { programsData } from "@/app/features/mock/ProgramCardData";
+import ProgramCard, {
+  ProgramCardProps,
+} from "@/app/components/card/ProgramCard";
 
 function toSlug(value: string) {
   return value
